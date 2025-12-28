@@ -2,12 +2,12 @@ Feature: User Signup
 
   Scenario: Sign up with valid data
     Given I select location
-      | country      | city  |
+      | country      | city   |
       | Saudi Arabia | Riyadh |
     When I click continue with the selected location
     And I select "my account" tab
     And I click signin or create a new account
-    And I enter the email "testrrrerdfetrer4345@test.com"
+    And I enter the email "testuseremail123@test.com"
     And I click continue button
     And I enter the name "This is a test user2"
     And I enter the password "P@ssw0rd"
@@ -20,11 +20,11 @@ Feature: User Signup
 
   Scenario: Sign in with valid data
     Given I select location
-      | country | city          |
-      | Egypt   | Greater Cairo |
+      | country      | city   |
+      | Saudi Arabia | Riyadh |
     When I select "my account" tab
     And I click signin or create a new account
-    And I enter the email "testrrrerdfetrer4345@test.com"
+    And I enter the email "testuseremail123@test.com"
     And I click continue button
     And I enter the password "P@ssw0rd"
     And I click continue button
